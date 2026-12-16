@@ -69,7 +69,7 @@ I'm a Computer Science and Engineering (AI) student passionate about engineering
 
 <div align="center">
 
-## 🚀 MISSION CONTROL — FEATURED PROJECTS
+## 🚀 FEATURED PROJECTS
 
 </div>
 
