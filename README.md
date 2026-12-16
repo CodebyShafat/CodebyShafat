@@ -18,7 +18,7 @@
 
 ---
 
-## 01 // PLAYER PROFILE
+## About Me
 
 <table>
 <tr>
@@ -39,7 +39,7 @@ My current quest is to turn complex ideas into reliable products — from API de
 </td>
 <td width="42%" valign="top">
 
-### SYSTEM STATUS
+### Current Focus
 
 ```yaml
 name: Shafat Ansari
@@ -62,20 +62,20 @@ status: Online
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:63E6FF,50:8B5CF6,100:FF4D9D" width="85%" />
 </div>
 
-## 02 // TECH ARSENAL
+## Technical Skills
 
 <div align="center">
 
-### LANGUAGES
+### Programming Languages
 <img src="https://skillicons.dev/icons?i=python,cpp,dart,sql&theme=dark" />
 
-### BACKEND & DATABASES
+### Backend & Databases
 <img src="https://skillicons.dev/icons?i=fastapi,flask,postgres,sqlite&theme=dark" />
 
-### AI, CLOUD & TOOLING
+### AI, Cloud & Tools
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,gcp,terraform,docker,kubernetes,linux,git,github,vscode&theme=dark" />
 
-### APP DEVELOPMENT
+### App Development
 <img src="https://skillicons.dev/icons?i=flutter&theme=dark" />
 
 </div>
@@ -93,13 +93,13 @@ status: Online
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:63E6FF,50:8B5CF6,100:FF4D9D" width="85%" />
 </div>
 
-## 03 // MISSIONS IN PROGRESS
+## Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### ◈ OCTOVIZN
+### OctoVizn
 **AI-powered CCTV analytics & attendance**
 
 Developing backend systems and integrating computer-vision pipelines for intelligent video analytics.
@@ -114,7 +114,7 @@ Developing backend systems and integrating computer-vision pipelines for intelli
 </td>
 <td width="50%" valign="top">
 
-### ◈ KRISHIMARKET
+### KrishiMarket
 **A multilingual marketplace for farmers**
 
 A farmer-first digital marketplace designed to connect agricultural producers with buyers.
@@ -133,7 +133,7 @@ A farmer-first digital marketplace designed to connect agricultural producers wi
 <tr>
 <td width="50%" valign="top">
 
-### ◈ STUDYLENS
+### StudyLens
 **An intelligent learning platform**
 
 Working on backend capabilities for student profiles, learning resources, and personalized recommendations.
@@ -150,7 +150,7 @@ Working on backend capabilities for student profiles, learning resources, and pe
 </td>
 <td width="50%" valign="top">
 
-### ◈ NEXT QUEST
+### More to Explore
 **Always building something new**
 
 I enjoy experimenting with ideas that combine software engineering and AI — especially projects that solve real problems.
@@ -170,7 +170,7 @@ I enjoy experimenting with ideas that combine software engineering and AI — es
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:63E6FF,50:8B5CF6,100:FF4D9D" width="85%" />
 </div>
 
-## 04 // GITHUB ACTIVITY
+## GitHub Statistics & Activity
 
 <div align="center">
 
@@ -191,7 +191,7 @@ I enjoy experimenting with ideas that combine software engineering and AI — es
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:63E6FF,50:8B5CF6,100:FF4D9D" width="85%" />
 </div>
 
-## 05 // ACHIEVEMENTS UNLOCKED
+## Achievements
 
 <div align="center">
 
@@ -203,7 +203,7 @@ I enjoy experimenting with ideas that combine software engineering and AI — es
 
 </div>
 
-## 06 // CONNECT TO THE PILOT
+## Connect With Me
 
 <div align="center">
 
