@@ -1,31 +1,24 @@
-<!--
-  CODEBYSHAFAT — CYBERPUNK ANIME PROFILE
-  Personal GitHub profile README
--->
-
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/CodebyShafat/CodebyShafat/main/assets/anime-space-hero.svg" alt="Anime-inspired CodebyShafat cyber space hero" />
+<img width="100%" src="https://raw.githubusercontent.com/CodebyShafat/CodebyShafat/main/assets/anime-space-hero.svg" alt="Anime Space Explorer — CodebyShafat" />
 
 <br/>
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=800&color=63E6FF&center=true&vCenter=true&width=760&lines=BACKEND+DEVELOPER+%2F+AI+ENTHUSIAST;BUILDING+INTELLIGENT+SYSTEMS;TURNING+IDEAS+INTO+REALITY;ALWAYS+LEARNING.+ALWAYS+BUILDING." alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=55DFFF&center=true&vCenter=true&width=760&lines=BACKEND+DEVELOPER+%2F+AI+ENTHUSIAST" alt="Backend Developer / AI Enthusiast" />
 </a>
 
 <br/>
 
 <a href="https://github.com/CodebyShafat">
-  <img src="https://img.shields.io/badge/GITHUB-CODEBYSHAFAT-0B1020?style=for-the-badge&logo=github&logoColor=63E6FF" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GITHUB-CODEBYSHAFAT-101522?style=for-the-badge&logo=github&logoColor=55DFFF&labelColor=555B66" alt="GitHub — CodebyShafat" />
 </a>
-<img src="https://img.shields.io/badge/FOCUS-AI%20%2F%20BACKEND-0B1020?style=for-the-badge&logo=target&logoColor=63E6FF" alt="Focus: AI and backend" />
-<img src="https://img.shields.io/badge/BASED_IN-INDIA-0B1020?style=for-the-badge&logo=googlemaps&logoColor=63E6FF" alt="Based in India" />
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:63E6FF,50:8B5CF6,100:FF4D9D" width="85%" />
+<img src="https://img.shields.io/badge/FOCUS-AI%20%2F%20BACKEND-101522?style=for-the-badge&logo=target&logoColor=55DFFF&labelColor=555B66" alt="Focus — AI / Backend" />
+<img src="https://img.shields.io/badge/BASED%20IN-INDIA-101522?style=for-the-badge&logo=map-pin&logoColor=55DFFF&labelColor=555B66" alt="Based in India" />
 
 </div>
+
+---
 
 ## 01 // PLAYER PROFILE
 
