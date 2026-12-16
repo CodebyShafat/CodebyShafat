@@ -4,9 +4,7 @@
 
 <br/>
 
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=55DFFF&center=true&vCenter=true&width=760&lines=BACKEND+DEVELOPER+%2F+AI+ENTHUSIAST" alt="Backend Developer / AI Enthusiast" />
-</a>
+<img src="https://raw.githubusercontent.com/CodebyShafat/CodebyShafat/main/assets/profile-tagline.svg" alt="Backend Developer / AI Enthusiast" />
 
 <br/>
 
