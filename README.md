@@ -5,7 +5,9 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:050816,35:101D46,70:2457A6,100:7B61FF&text=CODEBYSHAFAT&fontColor=FFFFFF&fontSize=55&fontAlignY=38&desc=EXPLORING%20THE%20UNIVERSE%20OF%20CODE&descAlignY=58&descSize=16&animation=fadeIn" />
+<img width="100%" src="https://raw.githubusercontent.com/CodebyShafat/CodebyShafat/main/assets/space-hero.svg" alt="CODEBYSHAFAT animated space explorer hero" />
+
+
 
 <a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=900&color=55D6FF&center=true&vCenter=true&width=650&lines=Backend+Developer+%7C+AI%2FML+Enthusiast;Building+intelligent+systems;Turning+ideas+into+working+software;Exploring+the+future+of+technology" alt="Typing SVG" />
