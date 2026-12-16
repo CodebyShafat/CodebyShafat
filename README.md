@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/CodebyShafat/CodebyShafat/main/assets/anime-space-hero.svg" alt="Anime Space Explorer — CodebyShafat" />
+<img width="100%" src="https://raw.githubusercontent.com/CodebyShafat/CodebyShafat/main/assets/anime-space-hero-v2.svg" alt="Anime Space Explorer — CodebyShafat" />
 
 <br/>
 
