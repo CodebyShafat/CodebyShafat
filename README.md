@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/CodebyShafat/CodebyShafat/main/assets/profile-tagline.svg" alt="Backend Developer / AI Enthusiast" />
+<img width="100%" src="https://raw.githubusercontent.com/CodebyShafat/CodebyShafat/main/assets/anime-space-hero.png" />
 
 <br/>
 
