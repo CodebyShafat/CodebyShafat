@@ -210,6 +210,9 @@ I enjoy experimenting with ideas that combine software engineering and AI — es
 <a href="https://github.com/CodebyShafat">
   <img src="https://img.shields.io/badge/GitHub-Follow-0B1020?style=for-the-badge&logo=github&logoColor=63E6FF" />
 </a>
+<a href="mailto:shafatansari130@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact%20Me-0B1020?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email Shafat" />
+</a>
 <a href="https://www.linkedin.com/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0B1020?style=for-the-badge&logo=linkedin&logoColor=63E6FF" />
 </a>
