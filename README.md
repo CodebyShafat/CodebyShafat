@@ -1,234 +1,149 @@
-<!--
-  CODEBYSHAFAT — CYBERPUNK ANIME PROFILE
-  Personal GitHub profile README
--->
+<!-- CODEBYSHAFAT | ANIME SPACE EXPLORER -->
 
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/CodebyShafat/CodebyShafat/main/assets/anime-space-hero.svg" alt="Anime-inspired CodebyShafat cyber space hero" />
+<img width="100%" src="https://raw.githubusercontent.com/CodebyShafat/CodebyShafat/main/assets/anime-space-hero.svg" alt="Anime Space Explorer — CodebyShafat" />
 
 <br/>
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=800&color=63E6FF&center=true&vCenter=true&width=760&lines=BACKEND+DEVELOPER+%2F+AI+ENTHUSIAST;BUILDING+INTELLIGENT+SYSTEMS;TURNING+IDEAS+INTO+REALITY;ALWAYS+LEARNING.+ALWAYS+BUILDING." alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=55DFFF&center=true&vCenter=true&width=700&lines=BUILDING+INTELLIGENT+SYSTEMS;BACKEND+DEVELOPER+%2F+AI+ENTHUSIAST;CREATE.+EXPLORE.+INNOVATE." alt="Animated profile tagline" />
 </a>
 
 <br/>
 
-<a href="https://github.com/CodebyShafat">
-  <img src="https://img.shields.io/badge/GITHUB-CODEBYSHAFAT-0B1020?style=for-the-badge&logo=github&logoColor=63E6FF" alt="GitHub" />
-</a>
-<img src="https://img.shields.io/badge/FOCUS-AI%20%2F%20BACKEND-0B1020?style=for-the-badge&logo=target&logoColor=63E6FF" alt="Focus: AI and backend" />
-<img src="https://img.shields.io/badge/BASED_IN-INDIA-0B1020?style=for-the-badge&logo=googlemaps&logoColor=63E6FF" alt="Based in India" />
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:63E6FF,50:8B5CF6,100:FF4D9D" width="85%" />
+<a href="https://github.com/CodebyShafat"><img src="https://img.shields.io/badge/◉%20GITHUB-CODEBYSHAFAT-111827?style=for-the-badge&labelColor=555B66&color=111827" alt="GitHub — CodebyShafat" /></a>
+<img src="https://img.shields.io/badge/◎%20FOCUS-AI%20%2F%20BACKEND-111827?style=for-the-badge&labelColor=555B66&color=111827" alt="Focus — AI and Backend" />
+<img src="https://img.shields.io/badge/♦%20BASED%20IN-INDIA-111827?style=for-the-badge&labelColor=555B66&color=111827" alt="Based in India" />
 
 </div>
 
-## 01 // PLAYER PROFILE
-
-<table>
-<tr>
-<td width="58%" valign="top">
-
-### Hey, I'm Shafat Ansari 👋
-
-I'm a **Computer Science & Engineering (AI) student** who enjoys building practical software, backend systems, and AI-powered applications.
-
-My current quest is to turn complex ideas into reliable products — from API design and databases to computer vision and intelligent workflows.
-
-- 🔭 Working on **backend engineering and AI-driven applications**
-- 🧠 Exploring **Computer Vision, Generative AI, and LLM integration**
-- ⚙️ Building with **Python, FastAPI, SQL, and Flutter**
-- ☁️ Learning more about **cloud infrastructure and distributed systems**
-- 🎯 Focused on becoming a better engineer, one project at a time
-
-</td>
-<td width="42%" valign="top">
-
-### SYSTEM STATUS
-
-```yaml
-name: Shafat Ansari
-handle: CodebyShafat
-role: Backend Developer
-field: CSE - Artificial Intelligence
-currently_learning:
-  - Backend architecture
-  - AI / ML engineering
-  - Cloud & DevOps
-mindset: Build > Break > Learn
-status: Online
-```
-
-</td>
-</tr>
-</table>
+---
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:63E6FF,50:8B5CF6,100:FF4D9D" width="85%" />
+
+## ✦ ABOUT ME ✦
+
+**Hey, I'm Shafat Ansari!**
+
+Computer Science & Engineering (AI) student, backend developer, and AI enthusiast.  
+I enjoy building useful software, designing APIs, and connecting intelligent models with real-world applications.
+
 </div>
 
-## 02 // TECH ARSENAL
+- 🚀 Building AI-powered applications and backend systems.
+- 🧠 Exploring Computer Vision, Generative AI, and LLM integration.
+- ⚙️ Working with Python, FastAPI, SQL, and Flutter.
+- ☁️ Exploring cloud computing, DevOps, and scalable architecture.
+- 🎯 Learning by building and solving practical problems.
+
+---
 
 <div align="center">
 
-### LANGUAGES
-<img src="https://skillicons.dev/icons?i=python,cpp,dart,sql&theme=dark" />
+## ✦ TECHNOLOGY CONSTELLATION ✦
 
-### BACKEND & DATABASES
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,cpp,dart&theme=dark" />
+
+**Backend & Databases**
+
 <img src="https://skillicons.dev/icons?i=fastapi,flask,postgres,sqlite&theme=dark" />
 
-### AI, CLOUD & TOOLING
+**AI, Cloud & Tools**
+
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,gcp,terraform,docker,kubernetes,linux,git,github,vscode&theme=dark" />
 
-### APP DEVELOPMENT
+**App Development**
+
 <img src="https://skillicons.dev/icons?i=flutter&theme=dark" />
 
 </div>
 
+---
+
 <div align="center">
 
-<img src="https://img.shields.io/badge/API_Design-0B1020?style=flat-square&logo=fastapi&logoColor=63E6FF" />
-<img src="https://img.shields.io/badge/Computer_Vision-0B1020?style=flat-square&logo=opencv&logoColor=63E6FF" />
-<img src="https://img.shields.io/badge/LLM_Integration-0B1020?style=flat-square&logo=googlegemini&logoColor=63E6FF" />
-<img src="https://img.shields.io/badge/REST_ APIs-0B1020?style=flat-square&logo=swagger&logoColor=63E6FF" />
+## ✦ MISSIONS IN PROGRESS ✦
 
 </div>
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:63E6FF,50:8B5CF6,100:FF4D9D" width="85%" />
-</div>
+### 🛰️ OCTOVIZN
+**AI-powered CCTV analytics and attendance system**
 
-## 03 // MISSIONS IN PROGRESS
+Developing backend infrastructure and integrating computer-vision pipelines for intelligent video analytics.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+- FastAPI backend and API workflows
+- Video processing and job management
+- Student identity and attendance workflows
+- Computer vision integration
 
-### ◈ OCTOVIZN
-**AI-powered CCTV analytics & attendance**
+### 🌱 KRISHIMARKET
+**AI-powered multilingual marketplace for farmers**
 
-Developing backend systems and integrating computer-vision pipelines for intelligent video analytics.
+A farmer-focused digital marketplace connecting agricultural producers with buyers.
 
-- FastAPI services and API workflows
-- Video-processing job management
-- Student identity and attendance flows
-- CV pipeline integration
-
-<sub>STACK: Python · FastAPI · Computer Vision</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### ◈ KRISHIMARKET
-**A multilingual marketplace for farmers**
-
-A farmer-first digital marketplace designed to connect agricultural producers with buyers.
-
-- Flutter-based application
-- Multilingual experience
+- Flutter application and multilingual experience
 - AI-assisted intent extraction
 - Bulk procurement workflows
+- Farmer-friendly marketplace features
 
-<sub>STACK: Flutter · Dart · FastAPI · AI</sub>
+[Explore KrishiMarket](https://github.com/CodebyShafat/KrishiMarket-AgriTech)
 
-[Explore project ↗](https://github.com/CodebyShafat/KrishiMarket-AgriTech)
+### 📚 STUDYLENS
+**AI-powered learning platform**
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ◈ STUDYLENS
-**An intelligent learning platform**
-
-Working on backend capabilities for student profiles, learning resources, and personalized recommendations.
+Backend work for student profiles, learning resources, and personalized recommendations.
 
 - FastAPI and SQLAlchemy
 - REST API architecture
 - Student profile management
 - Recommendation logic
 
-<sub>STACK: Python · FastAPI · SQLAlchemy</sub>
-
-[Explore project ↗](https://github.com/AliAhmad1101/StudyLens)
-
-</td>
-<td width="50%" valign="top">
-
-### ◈ NEXT QUEST
-**Always building something new**
-
-I enjoy experimenting with ideas that combine software engineering and AI — especially projects that solve real problems.
-
-- Backend architecture
-- AI-powered features
-- Cloud-native development
-- Clean, maintainable code
-
-<sub>STATUS: IN DEVELOPMENT</sub>
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:63E6FF,50:8B5CF6,100:FF4D9D" width="85%" />
-</div>
-
-## 04 // GITHUB ACTIVITY
+---
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=CodebyShafat&show_icons=true&hide_border=true&bg_color=0B1020&title_color=63E6FF&icon_color=8B5CF6&text_color=E5E7EB&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CodebyShafat&layout=compact&hide_border=true&bg_color=0B1020&title_color=63E6FF&text_color=E5E7EB" alt="Most used languages" />
+## ✦ GITHUB TRANSMISSION DATA ✦
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=CodebyShafat&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0B1020&title_color=55DFFF&icon_color=9B8CFF&text_color=E6EDF3" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CodebyShafat&layout=compact&hide_border=true&theme=tokyonight&bg_color=0B1020&title_color=55DFFF&text_color=E6EDF3" alt="Most used languages" />
 
 <br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=CodebyShafat&hide_border=true&background=0B1020&ring=63E6FF&fire=FF4D9D&currStreakLabel=63E6FF&sideLabels=E5E7EB&dates=9CA3AF&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
+<img width="75%" src="https://streak-stats.demolab.com?user=CodebyShafat&theme=tokyonight&hide_border=true&background=0B1020&ring=55DFFF&fire=9B8CFF&currStreakLabel=55DFFF" alt="GitHub contribution streak" />
 
 <br/>
 
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=CodebyShafat&bg_color=0B1020&color=63E6FF&line=8B5CF6&point=FF4D9D&area=true&hide_border=true" alt="Contribution activity graph" />
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=CodebyShafat&bg_color=0B1020&color=55DFFF&line=7B61FF&point=FFFFFF&area=true&hide_border=true" alt="GitHub activity graph" />
 
 </div>
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:63E6FF,50:8B5CF6,100:FF4D9D" width="85%" />
-</div>
-
-## 05 // ACHIEVEMENTS UNLOCKED
+---
 
 <div align="center">
 
-| RANK | ACHIEVEMENT |
-|:---:|---|
-| 🥇 | **Finalist** — Build with Bharat 4.0 |
-| 🥇 | **Finalist** — Hackingly Codex 3.0 |
-| ☁️ | **Participant** — Google Cloud Arcade Facilitator Program |
+## ✦ ACHIEVEMENTS UNLOCKED ✦
 
-</div>
+🏅 **Finalist** — Build with Bharat 4.0
 
-## 06 // CONNECT TO THE PILOT
+🏅 **Finalist** — Hackingly Codex 3.0
 
-<div align="center">
+☁️ **Google Cloud Arcade Facilitator Program**
 
-<a href="https://github.com/CodebyShafat">
-  <img src="https://img.shields.io/badge/GitHub-Follow-0B1020?style=for-the-badge&logo=github&logoColor=63E6FF" />
-</a>
-<a href="https://www.linkedin.com/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0B1020?style=for-the-badge&logo=linkedin&logoColor=63E6FF" />
-</a>
+---
+
+## ✦ CONNECT WITH ME ✦
+
+<a href="https://github.com/CodebyShafat"><img src="https://img.shields.io/badge/GitHub-CODEBYSHAFAT-111827?style=for-the-badge&logo=github&logoColor=55DFFF" /></a>
 
 <br/><br/>
 
-**“Keep your curiosity alive. The next breakthrough starts with one experiment.”**
+**“Create your own galaxy. Build. Explore. Innovate.”**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=145&section=footer&color=0:0B1020,45:312E81,75:6D28D9,100:0B1020" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:7B61FF,50:2457A6,100:050816" width="100%" />
 
-<sub>CODEBYSHAFAT © 2026 · BUILT WITH CURIOSITY & CAFFEINE</sub>
+<sub>CODEBYSHAFAT © 2026 · KEEP EXPLORING. KEEP BUILDING.</sub>
 
 </div>
