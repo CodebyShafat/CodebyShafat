@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/CodebyShafat/CodebyShafat/main/assets/space-hero.svg" alt="CODEBYSHAFAT animated space explorer hero" />
+<img width="100%" src="https://raw.githubusercontent.com/CodebyShafat/CodebyShafat/main/assets/anime-space-hero.svg" alt="CODEBYSHAFAT anime-style space explorer hero" />
 
 
 
