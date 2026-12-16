@@ -1,10 +1,10 @@
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/CodebyShafat/CodebyShafat/main/assets/anime-space-hero-v2.svg?raw=1" alt="Anime Space Explorer — CodebyShafat" />
+<img width="100%" src="https://raw.githubusercontent.com/CodebyShafat/CodebyShafat/main/assets/dragon-ball-z-goku.gif" alt="Goku watching the sunset — Dragon Ball Z" />
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/CodebyShafat/CodebyShafat/main/assets/profile-tagline.svg?raw=1" alt="Backend Developer / AI Enthusiast" />
+<img src="https://raw.githubusercontent.com/CodebyShafat/CodebyShafat/main/assets/profile-tagline.svg" alt="Backend Developer / AI Enthusiast" />
 
 <br/>
 
